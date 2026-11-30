@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -6,283 +5,108 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="CONSCIENCIA REAL. El camino libre hacia uno mismo. Un espacio para explorar, aprender y pensar libremente.">
 <title>CONSCIENCIA REAL | El camino libre hacia uno mismo</title>
-
 <style>
 *{box-sizing:border-box;scroll-behavior:smooth}
-body{
- margin:0;
- background:#07162e;
- color:#f4f7fa;
- font-family:Georgia,serif;
- line-height:1.7;
-}
-header{
- position:sticky;top:0;z-index:10;
- background:#081a33;
- border-bottom:1px solid #294766;
- padding:18px 5%;
-}
-.header-inner{
- max-width:1200px;margin:auto;
- display:flex;justify-content:space-between;
- align-items:center;gap:20px;flex-wrap:wrap;
-}
-.logo{
- color:#fff;text-decoration:none;
- font-family:Arial,sans-serif;
- font-weight:bold;letter-spacing:4px;font-size:19px;
-}
-.logo small{
- display:block;color:#a9d9f5;
- font-size:9px;letter-spacing:2px;
- font-weight:normal;
-}
-nav{display:flex;flex-wrap:wrap;gap:15px}
-nav a{
- color:#dceafa;text-decoration:none;
- font:12px Arial,sans-serif;
-}
-nav a:hover{color:#a9d9f5}
-.hero{
- min-height:550px;
- display:flex;align-items:center;justify-content:center;
- text-align:center;padding:80px 20px;
- background:
- radial-gradient(ellipse at center,rgba(80,145,190,.28),transparent 60%),
- linear-gradient(140deg,#07162e,#12395c,#07162e);
-}
-.hero-content{max-width:850px}
-.hero .small{
- color:#a9d9f5;text-transform:uppercase;
- letter-spacing:5px;font:12px Arial,sans-serif;
-}
-h1{font-size:clamp(38px,7vw,75px);letter-spacing:5px;line-height:1.2}
-.hero h2{font-size:23px;font-weight:normal;color:#c9e7f9}
+body{margin:0;background:#07162e;color:#f4f7fa;font-family:Georgia,serif;line-height:1.7}
+header{position:sticky;top:0;z-index:10;background:#081a33;border-bottom:1px solid #294766;padding:18px 5%}
+.header-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;letter-spacing:4px;font-size:19px}
+.logo small{display:block;color:#a9d9f5;font-size:9px;letter-spacing:2px;font-weight:normal}
+nav{display:flex;flex-wrap:wrap;gap:15px}nav a{color:#dceafa;text-decoration:none;font:12px Arial,sans-serif}nav a:hover{color:#a9d9f5}
+.hero{min-height:590px;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(rgba(3,12,28,.38),rgba(3,12,28,.65)),url('portada-estrellas.png') center/cover no-repeat}
+.hero-content{max-width:850px;text-shadow:0 2px 12px rgba(0,0,0,.65)}
+.hero .small{color:#c5e8ff;text-transform:uppercase;letter-spacing:5px;font:12px Arial,sans-serif}
+h1{font-size:clamp(38px,7vw,75px);letter-spacing:5px;line-height:1.2;margin:22px 0}
+.hero h2{font-size:23px;font-weight:normal;color:#e2f2ff;margin:0}
 .line{width:75px;height:1px;background:#a9d9f5;margin:30px auto}
-.hero p{font-style:italic;font-size:19px;color:#e1edf6}
-.button{
- display:inline-block;margin-top:20px;
- padding:12px 25px;border:1px solid #a9d9f5;
- border-radius:30px;text-decoration:none;
- color:#fff;font:12px Arial,sans-serif;
- letter-spacing:2px;
-}
+.hero p{font-style:italic;font-size:19px;color:#fff}
+.button{display:inline-block;margin-top:20px;padding:12px 25px;border:1px solid #a9d9f5;border-radius:30px;text-decoration:none;color:#fff;font:12px Arial,sans-serif;letter-spacing:2px}
 .button:hover{background:#a9d9f5;color:#07162e}
-main{max-width:1100px;margin:auto;padding:0 24px}
-section{padding:75px 0;border-bottom:1px solid #203b59}
-.kicker{
- color:#a9d9f5;font:11px Arial,sans-serif;
- letter-spacing:4px;text-transform:uppercase;
-}
-h2{font-size:38px;font-weight:normal;line-height:1.25}
-h3{font-size:23px;font-weight:normal;color:#c5e6fa}
-p{font-size:17px;color:#d3e0eb}
-.intro{font-size:20px;color:#e5f1fa}
-.grid{
- display:grid;grid-template-columns:repeat(3,1fr);
- gap:18px;margin-top:35px;
-}
-.card{
- display:block;padding:25px;
- border:1px solid #294766;border-radius:15px;
- background:#0d2745;text-decoration:none;
- transition:.2s;
-}
-.card:hover{border-color:#a9d9f5;transform:translateY(-3px)}
-.card h3{margin:8px 0}
-.card p{font:14px Arial,sans-serif;color:#b9cbdc;margin:0}
+main{max-width:1100px;margin:auto;padding:0 24px}section{padding:75px 0;border-bottom:1px solid #203b59}
+.kicker{color:#a9d9f5;font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase}
+h2{font-size:38px;font-weight:normal;line-height:1.25}h3{font-size:23px;font-weight:normal;color:#c5e6fa}
+p{font-size:17px;color:#d3e0eb}.intro{font-size:20px;color:#e5f1fa}
+.presentation-photo{display:block;width:min(100%,760px);max-height:440px;object-fit:cover;margin:38px auto 42px;border-radius:14px;border:1px solid #294766;box-shadow:0 12px 35px rgba(0,0,0,.3)}
+.presentation-copy{max-width:850px;margin:0 auto}.presentation-copy h2{text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}
+.card{display:block;padding:25px;border:1px solid #294766;border-radius:15px;background:#0d2745;text-decoration:none;transition:.2s}
+.card:hover{border-color:#a9d9f5;transform:translateY(-3px)}.card h3{margin:8px 0}.card p{font:14px Arial,sans-serif;color:#b9cbdc;margin:0}
 .number{font:11px Arial,sans-serif;color:#a9d9f5;letter-spacing:2px}
-.columns{
- display:grid;grid-template-columns:1fr 1fr;
- gap:20px;margin-top:30px;
-}
-.article{
- padding:25px;border:1px solid #294766;
- border-radius:15px;background:#0c2340;
-}
-.article h3{margin-top:0}
-.quote{
- margin:35px 0;padding:25px 30px;
- border-left:2px solid #a9d9f5;
- background:#0d2745;border-radius:0 12px 12px 0;
-}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:30px}
+.article{padding:25px;border:1px solid #294766;border-radius:15px;background:#0c2340}.article h3{margin-top:0}
+.quote{margin:35px 0;padding:25px 30px;border-left:2px solid #a9d9f5;background:#0d2745;border-radius:0 12px 12px 0}
 .quote p{font-size:21px;font-style:italic;margin:0}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.pills span{
- border:1px solid #294766;border-radius:30px;
- padding:7px 13px;color:#c5e6fa;font:12px Arial,sans-serif;
-}
-.contact{
- background:#0d2745;border:1px solid #294766;
- padding:28px;border-radius:15px;margin-top:25px;
-}
-.contact a{color:#a9d9f5}
-footer{
- text-align:center;background:#051124;
- padding:40px 20px;
-}
-footer strong{letter-spacing:4px;font: bold 14px Arial,sans-serif}
-footer p{font:12px Arial,sans-serif;color:#91a8bb}
-footer a{color:#a9d9f5;text-decoration:none;font:12px Arial,sans-serif}
-@media(max-width:800px){
- .grid{grid-template-columns:repeat(2,1fr)}
- .header-inner{display:block}
- nav{margin-top:15px}
-}
-@media(max-width:560px){
- .grid,.columns{grid-template-columns:1fr}
- h2{font-size:30px}
- section{padding:55px 0}
- .hero{min-height:480px}
- nav{gap:12px}
-}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.pills span{border:1px solid #294766;border-radius:30px;padding:7px 13px;color:#c5e6fa;font:12px Arial,sans-serif}
+.contact{background:#0d2745;border:1px solid #294766;padding:28px;border-radius:15px;margin-top:25px}.contact a{color:#a9d9f5}
+footer{text-align:center;background:#051124;padding:40px 20px}footer strong{letter-spacing:4px;font:bold 14px Arial,sans-serif}footer p{font:12px Arial,sans-serif;color:#91a8bb}footer a{color:#a9d9f5;text-decoration:none;font:12px Arial,sans-serif}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.header-inner{display:block}nav{margin-top:15px}}
+@media(max-width:560px){.grid,.columns{grid-template-columns:1fr}h2{font-size:30px}section{padding:55px 0}.hero{min-height:500px}nav{gap:12px}.hero .small{letter-spacing:3px}}
 </style>
 </head>
-
 <body>
-
-<header>
- <div class="header-inner">
-  <a class="logo" href="#inicio">CONSCIENCIA REAL
-   <small>EL CAMINO LIBRE HACIA UNO MISMO</small>
-  </a>
-  <nav>
-   <a href="#inicio">Inicio</a>
-   <a href="#espiritualidad">Espiritualidad</a>
-   <a href="#filosofia">Filosofía</a>
-   <a href="#simbolismo">Simbolismo</a>
-   <a href="#ciencia">Ciencia y universo</a>
-   <a href="#naturaleza">Naturaleza</a>
-   <a href="#reflexiones">Reflexiones</a>
-   <a href="#agradecimientos">Agradecimientos</a>
-  </nav>
- </div>
-</header>
-
-<div class="hero" id="inicio">
- <div class="hero-content">
-  <div class="small">Despertar · Explorar · Comprender</div>
-  <h1>CONSCIENCIA REAL</h1>
-  <h2>El camino libre hacia uno mismo.</h2>
-  <div class="line"></div>
-  <p>«No queremos decirte qué pensar. Queremos invitarte a pensar».</p>
-  <a class="button" href="#explorar">COMENZAR A EXPLORAR</a>
- </div>
-</div>
-
+<header><div class="header-inner">
+<a class="logo" href="#inicio">CONSCIENCIA REAL<small>EL CAMINO LIBRE HACIA UNO MISMO</small></a>
+<nav><a href="#inicio">Inicio</a><a href="#espiritualidad">Espiritualidad</a><a href="#filosofia">Filosofía</a><a href="#simbolismo">Simbolismo</a><a href="#ciencia">Ciencia y universo</a><a href="#naturaleza">Naturaleza</a><a href="#reflexiones">Reflexiones</a><a href="#agradecimientos">Agradecimientos</a></nav>
+</div></header>
+<div class="hero" id="inicio"><div class="hero-content">
+<div class="small">Despertar · Explorar · Comprender</div><h1>CONSCIENCIA REAL</h1><h2>El camino libre hacia uno mismo</h2><div class="line"></div>
+<p>«No queremos decirte qué pensar. Queremos invitarte a pensar».</p><a class="button" href="#explorar">COMENZAR A EXPLORAR</a>
+</div></div>
 <main>
-
 <section id="explorar">
- <div class="kicker">Bienvenidos</div>
- <h2>Un espacio para descubrir y comprender</h2>
- <p class="intro">CONSCIENCIA REAL es un espacio independiente dedicado a la exploración, el conocimiento y la reflexión. Un lugar para acercarnos a diferentes temas, descubrir nuevas perspectivas y desarrollar nuestro propio pensamiento.</p>
- <p>No seguimos religiones, doctrinas ni creencias impuestas. No pretendemos ofrecer verdades absolutas ni decirle a nadie cómo debe pensar. Creemos en la libertad de investigar, preguntar, aprender y construir un camino propio.</p>
- <div class="grid">
-  <a class="card" href="#espiritualidad"><span class="number">01</span><h3>Espiritualidad</h3><p>Consciencia, interioridad y autoconocimiento.</p></a>
-  <a class="card" href="#filosofia"><span class="number">02</span><h3>Filosofía</h3><p>Las grandes preguntas de la existencia.</p></a>
-  <a class="card" href="#simbolismo"><span class="number">03</span><h3>Simbolismo</h3><p>El lenguaje de los símbolos y sus significados.</p></a>
-  <a class="card" href="#ciencia"><span class="number">04</span><h3>Ciencia y universo</h3><p>El conocimiento y los misterios del cosmos.</p></a>
-  <a class="card" href="#naturaleza"><span class="number">05</span><h3>Naturaleza</h3><p>La vida y las conexiones de nuestro planeta.</p></a>
-  <a class="card" href="#reflexiones"><span class="number">06</span><h3>Reflexiones</h3><p>Ideas para mirar la vida desde otros puntos de vista.</p></a>
- </div>
- <div class="quote"><p>La búsqueda no consiste en aceptar todo lo que encontramos, sino en aprender a observar, investigar y pensar por nosotros mismos.</p></div>
+<img class="presentation-photo" src="presentacion-silueta.jpg" alt="Silueta en postura de meditación rodeada de luz azul y blanca">
+<div class="presentation-copy"><div class="kicker">Bienvenidos</div><h2>Un espacio para descubrir</h2>
+<p class="intro">Este es un espacio para pensar, aprender y descubrir.</p>
+<p>Para hacernos preguntas, mirar las cosas desde otro lugar y conocer un poco más sobre nosotros mismos y el mundo que nos rodea.</p>
+<p>Acá compartimos ideas, conocimientos y reflexiones sobre la vida, la espiritualidad, la filosofía, la ciencia y el universo.</p>
+<p>No hay verdades impuestas ni caminos que debas seguir. Cada uno es libre de pensar, explorar y encontrar su propio camino.</p>
+<p><strong>Un lugar para compartir lo que descubrimos y seguir aprendiendo juntos.</strong></p></div>
+<div class="grid">
+<a class="card" href="#espiritualidad"><span class="number">01</span><h3>Espiritualidad</h3><p>Consciencia, interioridad y autoconocimiento.</p></a>
+<a class="card" href="#filosofia"><span class="number">02</span><h3>Filosofía</h3><p>Las grandes preguntas de la existencia.</p></a>
+<a class="card" href="#simbolismo"><span class="number">03</span><h3>Simbolismo</h3><p>El lenguaje de los símbolos y sus significados.</p></a>
+<a class="card" href="#ciencia"><span class="number">04</span><h3>Ciencia y universo</h3><p>El conocimiento y los misterios del cosmos.</p></a>
+<a class="card" href="#naturaleza"><span class="number">05</span><h3>Naturaleza</h3><p>La vida y las conexiones de nuestro planeta.</p></a>
+<a class="card" href="#reflexiones"><span class="number">06</span><h3>Reflexiones</h3><p>Ideas para mirar la vida desde otros puntos de vista.</p></a>
+</div><div class="quote"><p>La búsqueda no consiste en aceptar todo lo que encontramos, sino en aprender a observar, investigar y pensar por nosotros mismos.</p></div>
 </section>
-
-<section id="espiritualidad">
- <div class="kicker">01 · Mirada interior</div>
- <h2>Espiritualidad</h2>
- <p class="intro">La espiritualidad puede ser una búsqueda personal de conexión con nuestra existencia, con los demás y con el mundo que habitamos. No necesita pertenecer a una religión ni aceptar una creencia determinada.</p>
- <div class="columns">
-  <article class="article"><h3>El despertar de la consciencia</h3><p>Tomar consciencia significa comenzar a observar nuestros pensamientos, emociones, decisiones y hábitos. Muchas veces actuamos automáticamente, sin detenernos a comprender por qué sentimos o hacemos determinadas cosas.</p><p>Despertar puede comenzar con una pregunta, una experiencia o un momento de silencio. No se trata de alcanzar la perfección, sino de conocernos cada vez mejor.</p></article>
-  <article class="article"><h3>El autoconocimiento</h3><p>Conocerse es reconocer nuestras fortalezas, contradicciones, deseos, temores y experiencias. Es un proceso que cambia con el tiempo y que nos permite comprender cómo nos relacionamos con nosotros mismos y con los demás.</p><p>No se trata de juzgarnos, sino de aprender a observarnos con honestidad.</p></article>
-  <article class="article"><h3>El silencio y la atención</h3><p>En medio del ruido cotidiano, encontrar momentos de pausa puede ayudarnos a ordenar ideas. Prestar atención al presente, respirar y observar lo que sentimos son formas sencillas de recuperar contacto con nuestra experiencia.</p></article>
-  <article class="article"><h3>Una búsqueda libre</h3><p>Cada persona tiene una historia y una manera propia de interpretar la vida. Podemos escuchar distintas perspectivas, aprender de ellas y conservar siempre el derecho a cuestionarlas. La libertad interior también implica cambiar de opinión.</p></article>
- </div>
-</section>
-
-<section id="filosofia">
- <div class="kicker">02 · El arte de preguntar</div>
- <h2>Filosofía</h2>
- <p class="intro">La filosofía comienza cuando nos animamos a preguntar. ¿Qué significa vivir bien? ¿Qué podemos conocer? ¿Somos realmente libres? ¿Cómo distinguimos lo justo de lo injusto?</p>
- <div class="columns">
-  <article class="article"><h3>Pensar por uno mismo</h3><p>Filosofar no es repetir frases de otros. Es examinar ideas, buscar razones, reconocer contradicciones y construir argumentos. Una opinión puede ser el comienzo de una reflexión, pero también merece ser revisada.</p></article>
-  <article class="article"><h3>Grandes pensadores</h3><p>A lo largo de la historia, diferentes pensadores reflexionaron sobre la verdad, la identidad, la felicidad, la sociedad y la libertad. Sus ideas nos permiten conocer otras épocas y descubrir nuevas maneras de interpretar el mundo.</p></article>
-  <article class="article"><h3>La existencia y el sentido</h3><p>Preguntarnos por el sentido de la vida no obliga a encontrar una única respuesta. Para algunas personas está en los vínculos; para otras, en crear, aprender, cuidar, explorar o contribuir a algo. Cada experiencia puede transformar nuestra mirada.</p></article>
-  <article class="article"><h3>La libertad de cuestionar</h3><p>Cuestionar no significa rechazar todo. Significa no aceptar una afirmación solamente porque alguien la presenta como incuestionable. Podemos escuchar con respeto y, al mismo tiempo, buscar fundamentos y sacar nuestras propias conclusiones.</p></article>
- </div>
-</section>
-
-<section id="simbolismo">
- <div class="kicker">03 · Signos y significados</div>
- <h2>Simbolismo</h2>
- <p class="intro">Los símbolos forman parte de la historia humana. Aparecen en el arte, la arquitectura, los relatos y las culturas. Una imagen puede transmitir ideas complejas y conservar significados que cambian a través del tiempo.</p>
- <div class="columns">
-  <article class="article"><h3>El lenguaje de los símbolos</h3><p>Un símbolo no siempre tiene un significado único. Su interpretación puede variar según la cultura, la época y el contexto. Para comprenderlo es importante investigar dónde aparece y quiénes lo utilizaron.</p></article>
-  <article class="article"><h3>Formas y figuras</h3><p>El círculo, la espiral, el triángulo y otras figuras geométricas aparecen en distintas tradiciones. Pueden representar continuidad, movimiento, equilibrio o transformación, aunque sus sentidos no son universales.</p></article>
-  <article class="article"><h3>Símbolos antiguos</h3><p>El estudio de símbolos antiguos permite conocer cómo distintas sociedades representaban la naturaleza, el tiempo, la vida y el mundo. Es importante diferenciar los registros históricos de las interpretaciones actuales.</p></article>
-  <article class="article"><h3>Interpretar con criterio</h3><p>Podemos encontrar significados personales en una imagen, pero conviene distinguir esa experiencia de aquello que está documentado. La curiosidad y el pensamiento crítico pueden convivir.</p></article>
- </div>
-</section>
-
-<section id="ciencia">
- <div class="kicker">04 · Conocimiento y descubrimiento</div>
- <h2>Ciencia y universo</h2>
- <p class="intro">La ciencia es una forma de investigar el mundo mediante observaciones, preguntas, hipótesis y pruebas. Sus explicaciones pueden mejorar cuando aparecen nuevas evidencias.</p>
- <div class="columns">
-  <article class="article"><h3>El origen del universo</h3><p>El modelo del Big Bang describe la evolución del universo desde un estado extremadamente caliente y denso hace aproximadamente 13.800 millones de años. Las observaciones muestran que el universo continúa expandiéndose.</p></article>
-  <article class="article"><h3>Estrellas y galaxias</h3><p>Las estrellas nacen, evolucionan y terminan sus ciclos de distintas maneras. Las galaxias reúnen enormes cantidades de estrellas, gas, polvo y materia oscura. Forman parte de una estructura cósmica inmensa.</p></article>
-  <article class="article"><h3>Cerebro y consciencia</h3><p>El cerebro participa en la percepción, la memoria, las emociones y el pensamiento. La consciencia continúa siendo un tema de investigación: existen avances importantes, pero todavía quedan preguntas abiertas sobre la experiencia subjetiva.</p></article>
-  <article class="article"><h3>El pensamiento científico</h3><p>Investigar implica distinguir entre una afirmación, una hipótesis y una evidencia. La ciencia invita a comparar explicaciones, revisar resultados y estar dispuestos a corregir lo que creíamos saber.</p></article>
- </div>
-</section>
-
-<section id="naturaleza">
- <div class="kicker">05 · Vida y planeta</div>
- <h2>Naturaleza</h2>
- <p class="intro">La naturaleza reúne sistemas vivos y no vivos que se relacionan de maneras complejas. Formamos parte de una red de vida y nuestras acciones tienen consecuencias sobre el entorno.</p>
- <div class="columns">
-  <article class="article"><h3>El origen de la vida</h3><p>La vida en la Tierra tiene una historia de miles de millones de años. A través de procesos evolutivos surgió una enorme diversidad de organismos adaptados a ambientes muy diferentes.</p></article>
-  <article class="article"><h3>La conexión entre los seres vivos</h3><p>Los ecosistemas están formados por organismos que interactúan entre sí y con el ambiente. Plantas, animales, hongos, microorganismos, agua, suelo y clima participan en equilibrios dinámicos.</p></article>
-  <article class="article"><h3>Nuestro lugar en el planeta</h3><p>Dependemos de los ecosistemas para obtener agua, alimentos, aire limpio y numerosos recursos. Cuidar la naturaleza también significa proteger las condiciones que hacen posible nuestra propia vida.</p></article>
-  <article class="article"><h3>Observar para comprender</h3><p>El cambio de las estaciones, el crecimiento de una planta o el comportamiento de un animal pueden despertar preguntas. Observar con atención es una forma sencilla de acercarnos al conocimiento.</p></article>
- </div>
-</section>
-
-<section id="reflexiones">
- <div class="kicker">06 · Ideas para detenerse</div>
- <h2>Reflexiones</h2>
- <p class="intro">Pensamientos y preguntas que no buscan imponer conclusiones. Son puntos de partida para mirar la vida desde otro ángulo y continuar construyendo una mirada propia.</p>
- <div class="columns">
-  <article class="article"><h3>La importancia de preguntar</h3><p>A veces una pregunta honesta vale más que una respuesta repetida. Preguntar nos permite reconocer lo que desconocemos, abrir posibilidades y descubrir que todavía podemos aprender.</p></article>
-  <article class="article"><h3>Cambiar también es crecer</h3><p>Cambiar de opinión frente a nuevas experiencias o mejores argumentos no es una debilidad. Puede ser una señal de que estamos revisando nuestras ideas y permitiéndonos evolucionar.</p></article>
-  <article class="article"><h3>El valor de lo cotidiano</h3><p>No todo descubrimiento tiene que ser extraordinario. A veces comprender una reacción, escuchar de verdad o prestar atención a un momento sencillo transforma nuestra manera de vivir el día.</p></article>
-  <article class="article"><h3>Un camino propio</h3><p>No existe una única manera de recorrer la vida. Podemos aprender de distintas experiencias y asumir la responsabilidad de nuestras decisiones. El camino propio se construye paso a paso.</p></article>
- </div>
- <div class="quote"><p>«No se trata de tener razón en todo, sino de conservar la libertad y la curiosidad para seguir aprendiendo».</p></div>
- <div class="pills"><span>Autoconocimiento</span><span>Libertad</span><span>Curiosidad</span><span>Pensamiento crítico</span><span>Aprendizaje</span><span>Respeto</span></div>
-</section>
-
-<section id="agradecimientos">
- <div class="kicker">Un espacio compartido</div>
- <h2>Agradecimientos y colaboraciones</h2>
- <p class="intro">CONSCIENCIA REAL es un proyecto independiente que busca crecer como un espacio abierto de lectura, aprendizaje e intercambio respetuoso.</p>
- <p>Gracias a quienes se acercan, leen, reflexionan y comparten este camino. Toda sugerencia o aporte de contenido puede ayudar a enriquecer el proyecto, siempre desde el respeto, la curiosidad y la libertad de pensamiento.</p>
- <div class="contact">
-  <h3>¿Querés compartir una idea?</h3>
-  <p>Podés escribirnos para enviar sugerencias, proponer temas o acercar una colaboración.</p>
-  <p><strong>Contacto:</strong> reemplazaremos este texto por tu correo cuando decidamos cuál publicar.</p>
-  <p><strong>Colaboraciones:</strong> el espacio para aportes se habilitará cuando incorporemos un enlace elegido por vos.</p>
- </div>
-</section>
-
+<section id="espiritualidad"><div class="kicker">01 · Mirada interior</div><h2>Espiritualidad</h2><p class="intro">La espiritualidad puede ser una búsqueda personal de conexión con nuestra existencia, con los demás y con el mundo que habitamos. No necesita pertenecer a una religión ni aceptar una creencia determinada.</p><div class="columns">
+<article class="article"><h3>El despertar de la consciencia</h3><p>Tomar consciencia significa comenzar a observar nuestros pensamientos, emociones, decisiones y hábitos. Muchas veces actuamos automáticamente, sin detenernos a comprender por qué sentimos o hacemos determinadas cosas.</p><p>Despertar puede comenzar con una pregunta, una experiencia o un momento de silencio. No se trata de alcanzar la perfección, sino de conocernos cada vez mejor.</p></article>
+<article class="article"><h3>El autoconocimiento</h3><p>Conocerse es reconocer nuestras fortalezas, contradicciones, deseos, temores y experiencias. Es un proceso que cambia con el tiempo y que nos permite comprender cómo nos relacionamos con nosotros mismos y con los demás.</p><p>No se trata de juzgarnos, sino de aprender a observarnos con honestidad.</p></article>
+<article class="article"><h3>El silencio y la atención</h3><p>En medio del ruido cotidiano, encontrar momentos de pausa puede ayudarnos a ordenar ideas. Prestar atención al presente, respirar y observar lo que sentimos son formas sencillas de recuperar contacto con nuestra experiencia.</p></article>
+<article class="article"><h3>Una búsqueda libre</h3><p>Cada persona tiene una historia y una manera propia de interpretar la vida. Podemos escuchar distintas perspectivas, aprender de ellas y conservar siempre el derecho a cuestionarlas. La libertad interior también implica cambiar de opinión.</p></article>
+</div></section>
+<section id="filosofia"><div class="kicker">02 · El arte de preguntar</div><h2>Filosofía</h2><p class="intro">La filosofía comienza cuando nos animamos a preguntar. ¿Qué significa vivir bien? ¿Qué podemos conocer? ¿Somos realmente libres? ¿Cómo distinguimos lo justo de lo injusto?</p><div class="columns">
+<article class="article"><h3>Pensar por uno mismo</h3><p>Filosofar no es repetir frases de otros. Es examinar ideas, buscar razones, reconocer contradicciones y construir argumentos. Una opinión puede ser el comienzo de una reflexión, pero también merece ser revisada.</p></article>
+<article class="article"><h3>Grandes pensadores</h3><p>A lo largo de la historia, diferentes pensadores reflexionaron sobre la verdad, la identidad, la felicidad, la sociedad y la libertad. Sus ideas nos permiten conocer otras épocas y descubrir nuevas maneras de interpretar el mundo.</p></article>
+<article class="article"><h3>La existencia y el sentido</h3><p>Preguntarnos por el sentido de la vida no obliga a encontrar una única respuesta. Para algunas personas está en los vínculos; para otras, en crear, aprender, cuidar, explorar o contribuir a algo. Cada experiencia puede transformar nuestra mirada.</p></article>
+<article class="article"><h3>La libertad de cuestionar</h3><p>Cuestionar no significa rechazar todo. Significa no aceptar una afirmación solamente porque alguien la presenta como incuestionable. Podemos escuchar con respeto y, al mismo tiempo, buscar fundamentos y sacar nuestras propias conclusiones.</p></article>
+</div></section>
+<section id="simbolismo"><div class="kicker">03 · Signos y significados</div><h2>Simbolismo</h2><p class="intro">Los símbolos forman parte de la historia humana. Aparecen en el arte, la arquitectura, los relatos y las culturas. Una imagen puede transmitir ideas complejas y conservar significados que cambian a través del tiempo.</p><div class="columns">
+<article class="article"><h3>El lenguaje de los símbolos</h3><p>Un símbolo no siempre tiene un significado único. Su interpretación puede variar según la cultura, la época y el contexto. Para comprenderlo es importante investigar dónde aparece y quiénes lo utilizaron.</p></article>
+<article class="article"><h3>Formas y figuras</h3><p>El círculo, la espiral, el triángulo y otras figuras geométricas aparecen en distintas tradiciones. Pueden representar continuidad, movimiento, equilibrio o transformación, aunque sus sentidos no son universales.</p></article>
+<article class="article"><h3>Símbolos antiguos</h3><p>El estudio de símbolos antiguos permite conocer cómo distintas sociedades representaban la naturaleza, el tiempo, la vida y el mundo. Es importante diferenciar los registros históricos de las interpretaciones actuales.</p></article>
+<article class="article"><h3>Interpretar con criterio</h3><p>Podemos encontrar significados personales en una imagen, pero conviene distinguir esa experiencia de aquello que está documentado. La curiosidad y el pensamiento crítico pueden convivir.</p></article>
+</div></section>
+<section id="ciencia"><div class="kicker">04 · Conocimiento y descubrimiento</div><h2>Ciencia y universo</h2><p class="intro">La ciencia es una forma de investigar el mundo mediante observaciones, preguntas, hipótesis y pruebas. Sus explicaciones pueden mejorar cuando aparecen nuevas evidencias.</p><div class="columns">
+<article class="article"><h3>El origen del universo</h3><p>El modelo del Big Bang describe la evolución del universo desde un estado extremadamente caliente y denso hace aproximadamente 13.800 millones de años. Las observaciones muestran que el universo continúa expandiéndose.</p></article>
+<article class="article"><h3>Estrellas y galaxias</h3><p>Las estrellas nacen, evolucionan y terminan sus ciclos de distintas maneras. Las galaxias reúnen enormes cantidades de estrellas, gas, polvo y materia oscura. Forman parte de una estructura cósmica inmensa.</p></article>
+<article class="article"><h3>Cerebro y consciencia</h3><p>El cerebro participa en la percepción, la memoria, las emociones y el pensamiento. La consciencia continúa siendo un tema de investigación: existen avances importantes, pero todavía quedan preguntas abiertas sobre la experiencia subjetiva.</p></article>
+<article class="article"><h3>El pensamiento científico</h3><p>Investigar implica distinguir entre una afirmación, una hipótesis y una evidencia. La ciencia invita a comparar explicaciones, revisar resultados y estar dispuestos a corregir lo que creíamos saber.</p></article>
+</div></section>
+<section id="naturaleza"><div class="kicker">05 · Vida y planeta</div><h2>Naturaleza</h2><p class="intro">La naturaleza reúne sistemas vivos y no vivos que se relacionan de maneras complejas. Formamos parte de una red de vida y nuestras acciones tienen consecuencias sobre el entorno.</p><div class="columns">
+<article class="article"><h3>El origen de la vida</h3><p>La vida en la Tierra tiene una historia de miles de millones de años. A través de procesos evolutivos surgió una enorme diversidad de organismos adaptados a ambientes muy diferentes.</p></article>
+<article class="article"><h3>La conexión entre los seres vivos</h3><p>Los ecosistemas están formados por organismos que interactúan entre sí y con el ambiente. Plantas, animales, hongos, microorganismos, agua, suelo y clima participan en equilibrios dinámicos.</p></article>
+<article class="article"><h3>Nuestro lugar en el planeta</h3><p>Dependemos de los ecosistemas para obtener agua, alimentos, aire limpio y numerosos recursos. Cuidar la naturaleza también significa proteger las condiciones que hacen posible nuestra propia vida.</p></article>
+<article class="article"><h3>Observar para comprender</h3><p>El cambio de las estaciones, el crecimiento de una planta o el comportamiento de un animal pueden despertar preguntas. Observar con atención es una forma sencilla de acercarnos al conocimiento.</p></article>
+</div></section>
+<section id="reflexiones"><div class="kicker">06 · Ideas para detenerse</div><h2>Reflexiones</h2><p class="intro">Pensamientos y preguntas que no buscan imponer conclusiones. Son puntos de partida para mirar la vida desde otro ángulo y continuar construyendo una mirada propia.</p><div class="columns">
+<article class="article"><h3>La importancia de preguntar</h3><p>A veces una pregunta honesta vale más que una respuesta repetida. Preguntar nos permite reconocer lo que desconocemos, abrir posibilidades y descubrir que todavía podemos aprender.</p></article>
+<article class="article"><h3>Cambiar también es crecer</h3><p>Cambiar de opinión frente a nuevas experiencias o mejores argumentos no es una debilidad. Puede ser una señal de que estamos revisando nuestras ideas y permitiéndonos evolucionar.</p></article>
+<article class="article"><h3>El valor de lo cotidiano</h3><p>No todo descubrimiento tiene que ser extraordinario. A veces comprender una reacción, escuchar de verdad o prestar atención a un momento sencillo transforma nuestra manera de vivir el día.</p></article>
+<article class="article"><h3>Un camino propio</h3><p>No existe una única manera de recorrer la vida. Podemos aprender de distintas experiencias y asumir la responsabilidad de nuestras decisiones. El camino propio se construye paso a paso.</p></article>
+</div><div class="quote"><p>«No se trata de tener razón en todo, sino de conservar la libertad y la curiosidad para seguir aprendiendo».</p></div><div class="pills"><span>Autoconocimiento</span><span>Libertad</span><span>Curiosidad</span><span>Pensamiento crítico</span><span>Aprendizaje</span><span>Respeto</span></div></section>
+<section id="agradecimientos"><div class="kicker">Un espacio compartido</div><h2>Agradecimientos y colaboraciones</h2><p class="intro">CONSCIENCIA REAL es un proyecto independiente que busca crecer como un espacio abierto de lectura, aprendizaje e intercambio respetuoso.</p><p>Gracias a quienes se acercan, leen, reflexionan y comparten este camino. Toda sugerencia o aporte de contenido puede ayudar a enriquecer el proyecto, siempre desde el respeto, la curiosidad y la libertad de pensamiento.</p><div class="contact"><h3>¿Querés compartir una idea?</h3><p>Podés escribirnos para enviar sugerencias, proponer temas o acercar una colaboración.</p><p><strong>Contacto:</strong> reemplazaremos este texto por tu correo cuando decidamos cuál publicar.</p><p><strong>Colaboraciones:</strong> el espacio para aportes se habilitará cuando incorporemos un enlace elegido por vos.</p></div></section>
 </main>
-
-<footer>
- <strong>CONSCIENCIA REAL</strong>
- <p>El camino libre hacia uno mismo.</p>
- <p>Despertar · Explorar · Comprender</p>
- <a href="#inicio">Volver al inicio ↑</a>
-</footer>
-
-</body>
-</html>
+<footer><strong>CONSCIENCIA REAL</strong><p>El camino libre hacia uno mismo.</p><p>Despertar · Explorar · Comprender</p><a href="#inicio">Volver al inicio ↑</a></footer>
+</body></html>
