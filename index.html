@@ -1,9 +1,22 @@
+en el index.html de GitHub reemplazando el código anterior.
+
+Conservé las fotos, las seis categorías, los videos y el formulario. La navegación de categorías y temas está incluida. No cambies los nombres de las imágenes al subir el código.
+portada-estrellas.pngImagenpresentacion-silueta.jpgImagenCONSCIENCIA-REAL-CODIGO-COMPLETO.txtDocumento
+Estás usando la versión gratuita de ChatGPT. Mejora tu plan para usar modelos avanzados, contar con una memoria mejorada y crear imágenes de mayor calidad.
+Prueba Plus gratis
+
+
+Pensar
+
+      CONSCIENCIA REAL CODIGO COMPLETO
+ 
 <!DOCTYPE html>
+
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="CONSCIENCIA REAL. El camino libre hacia uno mismo. Un espacio independiente para explorar, aprender y pensar libremente.">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="CONSCIENCIA REAL. El camino libre hacia uno mismo. Un espacio independiente para explorar, aprender y pensar libremente." name="description"/>
 <title>CONSCIENCIA REAL | El camino libre hacia uno mismo</title>
 <style>
 :root{--bg:#ffffff;--panel:#f5f9fd;--panel2:#ffffff;--line:#d5e4f1;--white:#063b78;--muted:#174b80;--accent:#064fa3;--soft:#06458f}
@@ -64,6 +77,28 @@ p{font-size:22px}
 footer strong{font-size:17px}footer p,footer a{font-size:15px}
 @media(max-width:600px){h2{font-size:39px}h3{font-size:26px}p{font-size:21px}.intro{font-size:23px}nav a{font-size:15px}.logo{font-size:19px}.logo small{font-size:10px}}
 
+
+/* Navegacion por secciones y subpaginas */
+#site-view{max-width:1040px;margin:0 auto;padding:0 24px;min-height:55vh}
+.view-page{padding:48px 0 70px;}
+.view-page[hidden]{display:none!important}
+.view-heading{margin-bottom:28px}
+.view-heading .kicker{margin-bottom:8px}
+.view-heading h2{margin-top:8px}
+.topic-grid,.section-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:28px 0 12px}
+.nav-card{display:block;text-decoration:none;background:#f5f9fd;border:1px solid #9bb9d7;border-left:6px solid #064fa3;border-radius:12px;padding:22px 24px;min-height:130px;transition:background .2s,transform .2s}
+.nav-card:hover{background:#eaf3fc;transform:translateY(-2px)}
+.nav-card .number{display:block;margin-bottom:8px;color:#064fa3}
+.nav-card h3{color:#063b78;margin:0 0 8px;font-size:27px}
+.nav-card p{color:#174b80;font-size:19px;margin:0}
+.back-link{display:inline-block;margin:0 0 24px;color:#064fa3;font: bold 17px Arial,sans-serif;text-decoration:none}
+.back-link:hover{text-decoration:underline}
+.topic-content{max-width:900px;padding:24px 0 10px}
+.topic-content p{font-size:22px;line-height:1.8}
+.topic-content h3{font-size:29px}
+.topic-video{margin-top:32px;padding-top:24px;border-top:1px solid #d5e4f1}
+#site-view .presentation-photo{margin-top:12px}
+@media(max-width:680px){.topic-grid,.section-grid{grid-template-columns:1fr;gap:13px}.nav-card{min-height:0;padding:19px}.nav-card h3{font-size:25px}.nav-card p{font-size:18px}.view-page{padding:34px 0 55px}.topic-content p{font-size:20px}}
 </style>
 </head>
 <body>
@@ -74,10 +109,10 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <div class="hero" id="inicio"><div class="hero-content">
 <div class="small">Despertar · Explorar · Comprender</div><h1>CONSCIENCIA REAL</h1><h2>El camino libre hacia uno mismo</h2><div class="line"></div>
 <p>«No queremos decirte qué pensar. Queremos invitarte a pensar».</p><a class="button" href="#explorar">COMENZAR A EXPLORAR</a>
-</div></div>
-<main>
+</div></div><div id="site-view"></div>
+<main hidden="hidden">
 <section id="explorar">
-<img class="presentation-photo" src="presentacion-silueta.jpg" alt="Silueta rodeada de luz azul y blanca">
+<img alt="Silueta rodeada de luz azul y blanca" class="presentation-photo" src="presentacion-silueta.jpg"/>
 <div class="presentation-copy"><div class="kicker">Bienvenidos</div><h2>Un espacio para descubrir</h2>
 <p class="intro">Este es un espacio para pensar, aprender y descubrir.</p>
 <p>Para hacernos preguntas, mirar las cosas desde otro lugar y conocer un poco más sobre nosotros mismos y el mundo que nos rodea.</p>
@@ -93,9 +128,8 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <a class="card" href="#reflexiones"><span class="number">06</span><h3>Reflexiones</h3><p>Ideas para mirar la vida desde otros puntos de vista.</p></a>
 </div><div class="quote"><p>La búsqueda no consiste en aceptar todo lo que encontramos, sino en aprender a observar, investigar y pensar por nosotros mismos.</p></div>
 </section>
-
 <section id="espiritualidad"><div class="kicker">01 · Mirada interior</div><h2>Espiritualidad</h2><p class="intro">La espiritualidad puede ser una búsqueda personal para conocernos, comprender lo que sentimos y encontrar nuestra propia manera de relacionarnos con la vida. No necesita pertenecer a una religión ni aceptar creencias impuestas.</p>
-<div class="spirit-image-wrap"><img class="spirit-image" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2PAHNgg8my-C9kKI6nXqNw4CAVGZQg-ZbxHxfk-ZdofsL18v5snrnXm6Oa_c" alt="Imagen simbólica elegida para la sección Espiritualidad" loading="lazy"></div>
+<div class="spirit-image-wrap"><img alt="Imagen simbólica elegida para la sección Espiritualidad" class="spirit-image" loading="lazy" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2PAHNgg8my-C9kKI6nXqNw4CAVGZQg-ZbxHxfk-ZdofsL18v5snrnXm6Oa_c"/></div>
 <div class="columns">
 <article class="article"><h3>El mundo interior</h3><p>Conocernos y descubrir quiénes somos implica prestar atención a nuestros pensamientos, emociones, deseos y experiencias. Es empezar a comprender qué nos mueve y qué cosas son importantes para nosotros.</p></article>
 <article class="article"><h3>La conciencia</h3><p>La conciencia tiene que ver con cómo pensamos, sentimos y percibimos lo que nos rodea. Nos permite observar nuestras experiencias y reconocer cómo interpretamos lo que vivimos.</p></article>
@@ -104,7 +138,6 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <article class="article"><h3>La meditación</h3><p>Meditar es dedicar un momento a bajar el ritmo, respirar y observar lo que pasa en nuestro interior. No hace falta hacerlo de una manera complicada: unos minutos de calma y atención pueden ser un buen comienzo.</p></article>
 <article class="article"><h3>El despertar de la conciencia</h3><p>Es empezar a mirar la vida desde otra perspectiva, reconocer hábitos y creencias, y prestar más atención a nuestras decisiones. No significa tener todas las respuestas, sino estar dispuestos a descubrir y aprender.</p></article>
 </div></section>
-
 <section id="filosofia"><div class="kicker">02 · El arte de preguntar</div><h2>Filosofía</h2><p class="intro">La filosofía nos invita a pensar, cuestionar y buscar nuestras propias conclusiones sobre la vida, el mundo y nuestra existencia.</p><div class="columns">
 <article class="article"><h3>¿Qué es la filosofía?</h3><p>La filosofía nace de la curiosidad y de la necesidad de comprender. Nos invita a hacernos preguntas sobre la vida, el mundo, nuestra existencia y todo aquello que muchas veces damos por sentado.</p><p>No se trata de aceptar respuestas porque otros las dicen, sino de pensar, cuestionar y buscar nuestras propias conclusiones.</p><p>Porque pensar también es una forma de descubrir.</p></article>
 <article class="article"><h3>¿Qué es la realidad?</h3><p>¿Vemos las cosas como realmente son o nuestra mente interpreta todo lo que percibimos?</p><p>Nuestra forma de ver el mundo está influida por nuestras experiencias, pensamientos, emociones y creencias. Por eso, dos personas pueden vivir una misma situación y entenderla de maneras muy diferentes.</p><p>¿Y si la realidad fuera mucho más amplia de lo que podemos percibir?</p></article>
@@ -114,7 +147,6 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <article class="article"><h3>El tiempo y la existencia</h3><p>El tiempo forma parte de todo lo que vivimos, pero ¿qué es realmente?</p><p>Podemos medirlo en horas, días y años, pero nuestra experiencia del tiempo es diferente: a veces parece pasar rápidamente y otras veces parece detenerse.</p><p>¿Por qué nos preocupa tanto el futuro? ¿Por qué recordamos el pasado? ¿Y cuánto valoramos el presente?</p></article>
 <article class="article"><h3>La verdad y las creencias</h3><p>No todo lo que creemos es necesariamente cierto.</p><p>Muchas ideas que consideramos verdaderas vienen de nuestra educación, cultura, entorno y experiencias personales.</p><p>Aprender a distinguir entre hechos, opiniones y creencias nos permite comprender mejor el mundo y cuestionar aquello que nunca nos detuvimos a pensar.</p><p>Buscar la verdad también significa estar dispuestos a cambiar de opinión.</p></article>
 </div></section>
-
 <section id="simbolismo"><div class="kicker">03 · Signos y significados</div><h2>Simbolismo</h2><p class="intro">Los símbolos forman parte de la historia de la humanidad. A través de ellos se expresaron ideas, conocimientos, creencias y formas de entender la vida. Muchos siguen despertando curiosidad y distintas interpretaciones.</p>
 <article class="article"><h3>El origen de los símbolos</h3><p>Los símbolos forman parte de la historia de la humanidad. A través de ellos se expresaron ideas, conocimientos, creencias y formas de entender la vida.</p><p>Muchos representan antiguas maneras de pensar y de interpretar el mundo, y todavía hoy siguen despertando preguntas y curiosidad.</p><p>Los símbolos pueden revelar mucho más de lo que vemos a simple vista.</p></article>
 <div class="columns">
@@ -124,21 +156,20 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <article class="article"><h3>Símbolos de diferentes culturas</h3><p>Una mirada a símbolos que surgieron en distintas tradiciones y que todavía hoy son reconocidos e interpretados de diferentes maneras.</p></article>
 </div>
 <div class="symbol-grid">
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">☥</div><h3>Ankh egipcio</h3><p>Representaba la vida y la continuidad de la existencia en el antiguo Egipto.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">◎</div><h3>Hunab Ku</h3><p>Se asocia hoy con la unidad y el universo, aunque su uso como símbolo maya antiguo es discutido y se difundió sobre todo en interpretaciones modernas.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">∞</div><h3>Nudo celta</h3><p>Sus líneas entrelazadas suelen asociarse con continuidad, unión y conexión.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">☯</div><h3>Yin y Yang</h3><p>Expresa la relación entre fuerzas opuestas y complementarias.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">☥</div><h3>Ankh egipcio</h3><p>Representaba la vida y la continuidad de la existencia en el antiguo Egipto.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">◎</div><h3>Hunab Ku</h3><p>Se asocia hoy con la unidad y el universo, aunque su uso como símbolo maya antiguo es discutido y se difundió sobre todo en interpretaciones modernas.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">∞</div><h3>Nudo celta</h3><p>Sus líneas entrelazadas suelen asociarse con continuidad, unión y conexión.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">☯</div><h3>Yin y Yang</h3><p>Expresa la relación entre fuerzas opuestas y complementarias.</p></div>
 </div>
 <article class="article" style="margin-top:20px"><h3>Símbolos y sus interpretaciones</h3><p>Estas figuras tienen historias y significados diversos. Las interpretaciones pueden variar según la época, la cultura y el contexto en el que aparecen.</p></article>
 <div class="symbol-grid">
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">❋</div><h3>Flor de la vida</h3><p>Figura geométrica formada por círculos entrelazados, asociada en interpretaciones actuales con la creación y la conexión de la vida.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">𓂀</div><h3>Ojo de Horus</h3><p>Símbolo egipcio relacionado con la protección y la salud.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">⟲</div><h3>Ouroboros</h3><p>Serpiente que muerde su propia cola; representa el ciclo, la renovación y el retorno.</p></div>
-<div class="symbol-card"><div class="symbol-mark" aria-hidden="true">〰</div><h3>Unalome</h3><p>En interpretaciones budistas modernas, representa el camino de la vida, sus dificultades y la búsqueda de claridad.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">❋</div><h3>Flor de la vida</h3><p>Figura geométrica formada por círculos entrelazados, asociada en interpretaciones actuales con la creación y la conexión de la vida.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">𓂀</div><h3>Ojo de Horus</h3><p>Símbolo egipcio relacionado con la protección y la salud.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">⟲</div><h3>Ouroboros</h3><p>Serpiente que muerde su propia cola; representa el ciclo, la renovación y el retorno.</p></div>
+<div class="symbol-card"><div aria-hidden="true" class="symbol-mark">〰</div><h3>Unalome</h3><p>En interpretaciones budistas modernas, representa el camino de la vida, sus dificultades y la búsqueda de claridad.</p></div>
 </div>
 <p style="font-size:13px;margin-top:18px">Nota: los signos se muestran como representaciones tipográficas. Las fotografías e imágenes históricas de cada símbolo se incorporarán cuando seleccionemos y verifiquemos las imágenes definitivas.</p>
 </section>
-
 <section id="ciencia"><div class="kicker">04 · Conocimiento y descubrimiento</div><h2>Ciencia y universo</h2><p class="intro">La ciencia nos ayuda a investigar cómo funciona el mundo y el universo. Cada descubrimiento abre nuevas preguntas y nos permite comprender un poco más lo que nos rodea.</p><div class="columns">
 <article class="article"><h3>El origen del universo</h3><p>Sabemos que el universo se originó hace aproximadamente 13.800 millones de años con el Big Bang, pero ¿qué había antes del Big Bang?</p></article>
 <article class="article"><h3>Galaxias, estrellas y planetas</h3><p>El universo contiene miles de millones de galaxias. Cada una reúne enormes cantidades de estrellas, planetas y otros cuerpos celestes. Nuestro Sol es una de esas estrellas y la Tierra forma parte de su sistema.</p></article>
@@ -147,7 +178,6 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <article class="article"><h3>El tiempo y el espacio</h3><p>El tiempo y el espacio forman parte de todo lo que conocemos, pero son mucho más complejos de lo que parecen. Según Einstein, el tiempo puede transcurrir de manera diferente dependiendo de la velocidad y la gravedad. Algo que cambió nuestra forma de entender el universo.</p></article>
 <article class="article"><h3>Misterios aún sin resolver</h3><p>Aunque la ciencia ha logrado grandes descubrimientos, todavía existen preguntas sin respuesta. ¿Qué es realmente la materia oscura? ¿Estamos solos en el universo? ¿Qué ocurre dentro de un agujero negro? Son algunos de los grandes misterios que siguen impulsando nuevas investigaciones.</p></article>
 </div></section>
-
 <section id="naturaleza"><div class="kicker">05 · Vida y planeta</div><h2>Naturaleza</h2><p class="intro">La naturaleza está llena de formas de vida y relaciones sorprendentes. Cada especie, cada ambiente y cada ciclo forma parte de un mundo en el que todo se conecta.</p>
 <div class="columns">
 <article class="article"><h3>La diversidad de la vida</h3><p>La naturaleza está llena de formas de vida diferentes. Desde los organismos más pequeños hasta los árboles gigantes y los animales más sorprendentes, cada especie tiene características propias y cumple una función en el planeta.</p></article>
@@ -159,15 +189,14 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 </div>
 <h3 style="margin-top:38px">Videos para descubrir la naturaleza</h3><p>Una selección de videos sobre animales, plantas y los ambientes naturales.</p>
 <div class="video-grid">
-<div class="video-card"><h3>La diversidad de la vida</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/lyXFSaR-3Vg" title="Video: La diversidad de la vida" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=lyXFSaR-3Vg" target="_blank" rel="noopener">Ver en YouTube</a></div>
-<div class="video-card"><h3>Los secretos de las plantas</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/SNR97-o-NOI" title="Video: Los secretos de las plantas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=SNR97-o-NOI" target="_blank" rel="noopener">Ver en YouTube</a></div>
-<div class="video-card"><h3>Los animales y su lenguaje</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/M5qrRWhC4bE" title="Video: Los animales y su lenguaje" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=M5qrRWhC4bE" target="_blank" rel="noopener">Ver en YouTube</a></div>
-<div class="video-card"><h3>Los ecosistemas</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/3p2Th6GKHo4" title="Video: Los ecosistemas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=3p2Th6GKHo4" target="_blank" rel="noopener">Ver en YouTube</a></div>
-<div class="video-card"><h3>Los ciclos de la naturaleza</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/CehxzF6b4wQ" title="Video: Los ciclos de la naturaleza" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=CehxzF6b4wQ" target="_blank" rel="noopener">Ver en YouTube</a></div>
-<div class="video-card"><h3>El ser humano y la naturaleza</h3><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/ACHCXFKFkzk" title="Video: El ser humano y la naturaleza" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=ACHCXFKFkzk" target="_blank" rel="noopener">Ver en YouTube</a></div>
+<div class="video-card"><h3>La diversidad de la vida</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/lyXFSaR-3Vg" title="Video: La diversidad de la vida"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=lyXFSaR-3Vg" rel="noopener" target="_blank">Ver en YouTube</a></div>
+<div class="video-card"><h3>Los secretos de las plantas</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/SNR97-o-NOI" title="Video: Los secretos de las plantas"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=SNR97-o-NOI" rel="noopener" target="_blank">Ver en YouTube</a></div>
+<div class="video-card"><h3>Los animales y su lenguaje</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/M5qrRWhC4bE" title="Video: Los animales y su lenguaje"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=M5qrRWhC4bE" rel="noopener" target="_blank">Ver en YouTube</a></div>
+<div class="video-card"><h3>Los ecosistemas</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/3p2Th6GKHo4" title="Video: Los ecosistemas"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=3p2Th6GKHo4" rel="noopener" target="_blank">Ver en YouTube</a></div>
+<div class="video-card"><h3>Los ciclos de la naturaleza</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/CehxzF6b4wQ" title="Video: Los ciclos de la naturaleza"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=CehxzF6b4wQ" rel="noopener" target="_blank">Ver en YouTube</a></div>
+<div class="video-card"><h3>El ser humano y la naturaleza</h3><div class="video-frame"><iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" src="https://www.youtube-nocookie.com/embed/ACHCXFKFkzk" title="Video: El ser humano y la naturaleza"></iframe></div><a class="video-link" href="https://www.youtube.com/watch?v=ACHCXFKFkzk" rel="noopener" target="_blank">Ver en YouTube</a></div>
 </div>
 </section>
-
 <section id="reflexiones"><div class="kicker">06 · Ideas para detenerse</div><h2>Reflexiones</h2><p class="intro">Un espacio para detenernos un momento, mirar las cosas desde otra perspectiva y pensar sobre situaciones de la vida cotidiana.</p><div class="columns">
 <article class="article"><h3>Nuestra forma de pensar</h3><p>Muchas veces pensamos de una manera porque así aprendimos a hacerlo. Cuestionar nuestras propias ideas nos permite descubrir otras formas de entender las cosas.</p></article>
 <article class="article"><h3>Lo que creemos saber</h3><p>No siempre conocemos toda la historia. A veces damos algo por cierto sin investigar o escuchar otros puntos de vista.</p></article>
@@ -176,11 +205,70 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <article class="article"><h3>Mirar la vida desde otra perspectiva</h3><p>Una misma situación puede tener diferentes interpretaciones. Aprender a mirar desde otros puntos de vista nos ayuda a comprender mejor a los demás y a nosotros mismos.</p></article>
 <article class="article"><h3>Seguir aprendiendo</h3><p>Nunca dejamos de descubrir cosas nuevas. Cuestionar, investigar y mantener la curiosidad nos permite crecer y ampliar nuestra manera de ver el mundo.</p></article>
 </div><div class="quote"><p>«No se trata de tener razón en todo, sino de conservar la libertad y la curiosidad para seguir aprendiendo».</p></div></section>
-
 <section id="consultas"><div class="kicker">Un espacio compartido</div><h2>Dudas, consultas y sugerencias</h2><p class="intro">CONSCIENCIA REAL también se construye con tus preguntas e inquietudes. Si hay algún tema que te interesa, algo que te gustaría comprender mejor o una pregunta que quisieras compartir, este espacio es para vos. Tus propuestas pueden ayudarnos a descubrir nuevos temas y seguir aprendiendo juntos.</p>
-<div class="contact"><form class="contact-form" action="https://formspree.io/f/mljbywoq" method="POST"><input type="hidden" name="_subject" value="Nueva consulta desde CONSCIENCIA REAL"><div><label for="nombre">Nombre (opcional)</label><input id="nombre" type="text" name="nombre" autocomplete="name"></div><div><label for="correo">Correo electrónico (opcional, para poder responderte)</label><input id="correo" type="email" name="email" autocomplete="email"></div><div><label for="consulta">Tu consulta, pregunta o sugerencia</label><textarea id="consulta" name="message" required placeholder="Escribí tu mensaje aquí..."></textarea></div><button type="submit">Enviar consulta</button></form><p style="margin-top:18px"><strong>También podés escribirnos:</strong> <a href="mailto:conscienciareal8@gmail.com">conscienciareal8@gmail.com</a></p></div>
+<div class="contact"><form action="https://formspree.io/f/mljbywoq" class="contact-form" method="POST"><input name="_subject" type="hidden" value="Nueva consulta desde CONSCIENCIA REAL"/><div><label for="nombre">Nombre (opcional)</label><input autocomplete="name" id="nombre" name="nombre" type="text"/></div><div><label for="correo">Correo electrónico (opcional, para poder responderte)</label><input autocomplete="email" id="correo" name="email" type="email"/></div><div><label for="consulta">Tu consulta, pregunta o sugerencia</label><textarea id="consulta" name="message" placeholder="Escribí tu mensaje aquí..." required=""></textarea></div><button type="submit">Enviar consulta</button></form><p style="margin-top:18px"><strong>También podés escribirnos:</strong> <a href="mailto:conscienciareal8@gmail.com">conscienciareal8@gmail.com</a></p></div>
 </section>
 <section id="agradecimientos"><div class="kicker">Gracias por acompañar</div><h2>Agradecimientos y colaboraciones</h2><p class="intro">CONSCIENCIA REAL es un proyecto independiente que busca crecer como un espacio abierto de lectura, aprendizaje e intercambio respetuoso.</p><p>Gracias a quienes se acercan, leen, reflexionan y comparten este camino. Cada consulta, sugerencia y aporte de ideas ayuda a enriquecer este espacio.</p><p>Próximamente se podrá sumar un medio de colaboración voluntaria.</p></section>
 </main>
 <footer><strong>CONSCIENCIA REAL</strong><p>El camino libre hacia uno mismo.</p><p>Despertar · Explorar · Comprender</p><p><a href="mailto:conscienciareal8@gmail.com">conscienciareal8@gmail.com</a></p><a href="#inicio">Volver al inicio ↑</a></footer>
-</body></html>
+<script>(function(){
+const source=document.querySelector('main');
+const app=document.getElementById('site-view');
+if(!source||!app)return;
+const sections=['espiritualidad','filosofia','simbolismo','ciencia','naturaleza','reflexiones'];
+const names={espiritualidad:'Espiritualidad',filosofia:'Filosofía',simbolismo:'Simbolismo',ciencia:'Ciencia y universo',naturaleza:'Naturaleza',reflexiones:'Reflexiones'};
+const blurbs={espiritualidad:'Conocernos, explorar nuestro mundo interior y nuestra conciencia.',filosofia:'Preguntas sobre la vida, la realidad y nuestra libertad.',simbolismo:'Símbolos, imágenes y significados de distintas culturas.',ciencia:'Lo que conocemos y aquello que todavía investigamos.',naturaleza:'La diversidad de la vida y las relaciones que sostienen el planeta.',reflexiones:'Ideas para mirar la vida desde otras perspectivas.'};
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const sectionData={};
+function make(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!==undefined)e.innerHTML=html;return e;}
+function route(){const bits=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);if(!bits.length||bits[0]==='inicio'||bits[0]==='explorar')return {type:'home'};if(bits[0]==='consultas'||bits[0]==='agradecimientos')return {type:'extra',id:bits[0]};if(bits.length===1&&names[bits[0]])return {type:'section',id:bits[0]};if(bits.length>=2&&names[bits[0]])return {type:'topic',section:bits[0],topic:bits.slice(1).join('/')};return {type:'home'};}
+function show(){const r=route();app.innerHTML='';
+ if(r.type==='home'){
+  const original=document.getElementById('explorar').cloneNode(true);original.removeAttribute('id');
+  const oldGrid=original.querySelector('.grid');if(oldGrid)oldGrid.remove();
+  app.append(original);
+  const grid=make('div','section-grid');
+  sections.forEach((id,i)=>{const a=make('a','nav-card',`<span class="number">0${i+1}</span><h3>${names[id]}</h3><p>${blurbs[id]}</p>`);a.href='#/'+id;grid.append(a);});
+  const heading=make('div','view-heading',`<div class="kicker">Explorá los contenidos</div><h2>Elegí una sección</h2><p class="intro">Cada sección tiene sus propios temas. Entrá para descubrirlos y conocer más.</p>`);
+  app.append(heading,grid);
+  const extra=make('div','section-grid');[['consultas','Dudas, consultas y sugerencias','Compartí tus preguntas e ideas.'],['agradecimientos','Agradecimientos y colaboraciones','Conocé más sobre este proyecto.']].forEach(([id,n,d])=>{let a=make('a','nav-card',`<h3>${n}</h3><p>${d}</p>`);a.href='#/'+id;extra.append(a)});app.append(extra);
+ }else if(r.type==='section'){
+  const data=sectionData[r.id];
+  app.append(make('a','back-link','← Volver al inicio'));app.lastChild.href='#inicio';
+  app.append(make('div','view-heading',`<div class="kicker">Sección</div><h2>${names[r.id]}</h2><p class="intro">${data.intro}</p>`));
+  const grid=make('div','topic-grid');data.topics.forEach((t,i)=>{const a=make('a','nav-card',`<span class="number">TEMA 0${i+1}</span><h3>${t.title}</h3><p>${t.summary}</p>`);a.href='#/'+r.id+'/'+t.id;grid.append(a)});app.append(grid);
+  if(r.id==='naturaleza'&&data.videos.length){const v=make('div','topic-video',`<h3>Videos para descubrir la naturaleza</h3><p>También podés encontrar estos videos dentro de los temas relacionados.</p>`);data.videos.forEach(card=>v.append(card.cloneNode(true)));app.append(v);}
+ }else if(r.type==='topic'){
+  const data=sectionData[r.section];const t=data&&data.topics.find(x=>x.id===r.topic);
+  if(!t){location.hash='#/'+r.section;return;}
+  const back=make('a','back-link','← Volver a '+names[r.section]);back.href='#/'+r.section;app.append(back);
+  app.append(make('div','view-heading',`<div class="kicker">${names[r.section]}</div><h2>${t.title}</h2>`));
+  const content=make('div','topic-content');content.append(t.content.cloneNode(true));app.append(content);
+  if(t.video){const v=make('div','topic-video');v.append(t.video.cloneNode(true));app.append(v);}
+ }else if(r.type==='extra'){
+  const sec=document.getElementById(r.id);if(!sec)return;
+  const back=make('a','back-link','← Volver al inicio');back.href='#inicio';app.append(back);const clone=sec.cloneNode(true);clone.removeAttribute('id');clone.style.border='0';app.append(clone);
+ }
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+// Build each section's topic list from the existing approved content.
+sections.forEach(id=>{const sec=document.getElementById(id);if(!sec)return;const topics=[];
+ let articles=[...sec.querySelectorAll(':scope > .columns > .article, :scope > .article')];
+ // Symbolism's cultural and interpretive symbol galleries are individual topic pages too.
+ if(id==='simbolismo'){
+  const cols=sec.querySelector(':scope > .columns');if(cols)articles=[...cols.querySelectorAll(':scope > .article')];
+  const grids=[...sec.querySelectorAll(':scope > .symbol-grid')];
+  const labels=['Símbolos de diferentes culturas','Símbolos y sus interpretaciones'];
+  grids.forEach((g,gi)=>{const wrapper=make('div','topic-content');g.querySelectorAll(':scope > .symbol-card').forEach(c=>wrapper.append(c.cloneNode(true)));topics.push({title:labels[gi]||'Galería de símbolos',id:slug(labels[gi]||'galeria'),summary:'Conocé algunos símbolos y sus interpretaciones.',content:wrapper});});
+ }
+ articles.forEach(a=>{const h=a.querySelector('h3');if(!h)return;const title=h.textContent.trim();const content=a.cloneNode(true);const p=content.querySelector('p');const summary=p?p.textContent.trim().slice(0,155):'Entrá para conocer más sobre este tema.';topics.push({title,id:slug(title),summary,content});});
+ // For sections whose topics are all in .columns, include them as separate pages.
+ const intro=(sec.querySelector(':scope > .intro')||{}).textContent||'';
+ const videos=id==='naturaleza'?[...sec.querySelectorAll('.video-card')]:[];
+ topics.forEach(t=>{const match=videos.find(v=>{const h=v.querySelector('h3');return h&&slug(h.textContent)===t.id});if(match)t.video=match;});
+ sectionData[id]={intro,topics,videos};
+});
+// Make the primary navigation use the same page routing.
+document.querySelectorAll('header nav a').forEach(a=>{const id=(a.getAttribute('href')||'').slice(1);if(names[id])a.setAttribute('href','#/'+id);else if(id==='inicio')a.setAttribute('href','#inicio');else if(id==='consultas')a.setAttribute('href','#/consultas');});
+window.addEventListener('hashchange',show);show();
+})();</script></body></html>
