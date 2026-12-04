@@ -87,6 +87,27 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 .topic-video{margin-top:32px;padding-top:24px;border-top:1px solid #d5e4f1}
 #site-view .presentation-photo{margin-top:12px}
 @media(max-width:680px){.topic-grid,.section-grid{grid-template-columns:1fr;gap:13px}.nav-card{min-height:0;padding:19px}.nav-card h3{font-size:25px}.nav-card p{font-size:18px}.view-page{padding:34px 0 55px}.topic-content p{font-size:20px}}
+
+/* Recursos visuales pequeños para el tema "El mundo interior" */
+.world-inner-article h3{margin-top:30px}
+.world-visuals{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start;margin:22px auto 28px;max-width:760px}
+.world-visuals figure{margin:0;text-align:center}
+.world-visuals svg{display:block;width:130px;max-width:100%;height:auto;margin:0 auto 7px}
+.world-visuals figcaption{font-size:14px;line-height:1.35;color:#52677e}
+.world-books{display:grid;gap:18px;margin:20px 0 28px}
+.world-book{display:grid;grid-template-columns:100px 1fr;gap:18px;align-items:center}
+.world-book p{margin:7px 0;font-size:18px;line-height:1.55}
+.world-book strong{font-size:19px}
+.world-book em{font-size:16px;color:#60758a}
+.book-cover{width:100px;height:145px;display:flex;flex-direction:column;justify-content:space-between;padding:12px 8px;text-align:center;box-shadow:0 3px 9px #182c4226;border:1px solid #ffffff80;color:#fff;font-family:Georgia,serif}
+.book-cover span{font-size:13px;line-height:1.25;font-weight:bold;letter-spacing:.4px}
+.book-cover small{font-size:9px;letter-spacing:.7px}
+.cover-frankl{background:linear-gradient(145deg,#425b69,#9b8065)}
+.cover-now{background:linear-gradient(145deg,#637f75,#c2b58b);color:#203d35}
+.cover-agreements{background:linear-gradient(145deg,#a45f50,#d6a36b)}
+.world-video-note{margin-top:30px;padding:20px;background:#f1f5f8;border-radius:12px}
+.world-video-note p{font-size:18px}
+@media(max-width:680px){.world-visuals{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.world-visuals svg{width:120px}.world-book{grid-template-columns:82px 1fr;gap:13px}.book-cover{width:82px;height:122px;padding:9px 6px}.book-cover span{font-size:11px}.world-book p{font-size:16px}.world-book strong{font-size:17px}.world-book em{font-size:14px}}
 </style>
 </head>
 <body>
@@ -119,7 +140,35 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <section id="espiritualidad"><div class="kicker">01 · Mirada interior</div><h2>Espiritualidad</h2><p class="intro">La espiritualidad puede ser una búsqueda personal para conocernos, comprender lo que sentimos y encontrar nuestra propia manera de relacionarnos con la vida. No necesita pertenecer a una religión ni aceptar creencias impuestas.</p>
 <div class="spirit-image-wrap"><img alt="Imagen simbólica elegida para la sección Espiritualidad" class="spirit-image" loading="lazy" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2PAHNgg8my-C9kKI6nXqNw4CAVGZQg-ZbxHxfk-ZdofsL18v5snrnXm6Oa_c"/></div>
 <div class="columns">
-<article class="article"><h3>El mundo interior</h3><p>Conocernos y descubrir quiénes somos implica prestar atención a nuestros pensamientos, emociones, deseos y experiencias. Es empezar a comprender qué nos mueve y qué cosas son importantes para nosotros.</p></article>
+<article class="article world-inner-article">
+<h3>¿Qué es nuestro mundo interior?</h3>
+<p>Todos tenemos un mundo interior. Allí están nuestros pensamientos, sentimientos, recuerdos, sueños y emociones.</p>
+<p>Aunque no podemos verlo, forma parte de nuestra vida todos los días. Influye en cómo pensamos, cómo nos sentimos y cómo tratamos a los demás.</p>
+<p>Muchas veces estamos tan ocupados con lo que sucede afuera que nos olvidamos de nosotros mismos. Por eso, es importante aprender a escucharnos, reconocer lo que sentimos y entender qué queremos realmente.</p>
+<div class="world-visuals" aria-label="Ilustraciones sobre el mundo interior">
+<figure><svg viewBox="0 0 160 130" role="img" aria-label="Silueta de una cabeza con pensamientos y un corazón"><path d="M79 17c-27 0-45 20-45 47 0 16 8 27 21 35v17h50V98c12-8 20-20 20-36 0-26-19-45-46-45Z" fill="#e5edf7" stroke="#58799d" stroke-width="3"/><path d="M82 36c-13 0-23 10-23 23 0 8 4 14 11 18l-4 17 17-8c13 0 23-10 23-23S96 36 82 36Z" fill="#fff" stroke="#7b9bbd" stroke-width="2"/><path d="M82 62c-7-10-18 0 0 12 18-12 7-22 0-12Z" fill="#d88d9a"/><circle cx="44" cy="27" r="5" fill="#d7b56d"/><path d="M112 22l5-8 5 8 8 5-8 5-5 8-5-8-8-5Z" fill="#d7b56d"/></svg><figcaption>Conocernos por dentro</figcaption></figure>
+<figure><svg viewBox="0 0 160 130" role="img" aria-label="Puerta abierta que deja pasar luz"><path d="M39 112V18h75v94" fill="#e8edf3" stroke="#58799d" stroke-width="3"/><path d="M55 105V28l48-8v85Z" fill="#f5e8c7" stroke="#8d7957" stroke-width="3"/><path d="M103 20 145 42v70h-42Z" fill="#f8df9d" opacity=".65"/><path d="M111 42l25 13M111 58l25 13M111 74l25 13" stroke="#fff4d5" stroke-width="4"/><circle cx="93" cy="67" r="3" fill="#8d7957"/></svg><figcaption>Mirar hacia nuestro interior</figcaption></figure>
+<figure><svg viewBox="0 0 160 130" role="img" aria-label="Perfil de una cabeza con corazón y burbuja de pensamiento"><path d="M56 111V78c-12-8-19-22-19-37 0-22 17-37 40-37 25 0 42 18 42 42 0 13-5 22-14 30l-2 35Z" transform="translate(0 8)" fill="#e5edf7" stroke="#58799d" stroke-width="3"/><path d="M79 54c-8-11-20 1 0 15 20-14 8-26 0-15Z" fill="#d88d9a"/><path d="M108 10h30a10 10 0 0 1 10 10v12a10 10 0 0 1-10 10h-9l-8 8v-8h-13a10 10 0 0 1-10-10V20a10 10 0 0 1 10-10Z" fill="#fff" stroke="#8ba5bf" stroke-width="2"/><circle cx="119" cy="26" r="2.5" fill="#8ba5bf"/><circle cx="128" cy="26" r="2.5" fill="#8ba5bf"/><circle cx="137" cy="26" r="2.5" fill="#8ba5bf"/></svg><figcaption>Comprender lo que sentimos</figcaption></figure>
+<figure><svg viewBox="0 0 160 130" role="img" aria-label="Camino que avanza hacia una luz"><path d="M14 111c30-30 44-12 64-38 17-22 31-25 68-39" fill="none" stroke="#a9b9c8" stroke-width="18" stroke-linecap="round"/><path d="M14 111c30-30 44-12 64-38 17-22 31-25 68-39" fill="none" stroke="#f7f4ed" stroke-width="2" stroke-dasharray="5 8"/><circle cx="136" cy="29" r="15" fill="#f3d98e"/><path d="M136 3v-7M136 62v-7M110 29h-7M169 29h-7M118 11l-5-5M158 53l-5-5M154 11l5-5" stroke="#d7b56d" stroke-width="3" stroke-linecap="round"/></svg><figcaption>El camino del autoconocimiento</figcaption></figure>
+</div>
+<h3>Conocernos mejor</h3>
+<p>Conocernos significa prestar atención a lo que pasa dentro de nosotros.</p>
+<ul><li>¿Qué cosas nos hacen felices?</li><li>¿Qué situaciones nos preocupan?</li><li>¿Por qué reaccionamos de determinada manera?</li><li>¿Qué queremos cambiar o mejorar?</li></ul>
+<p>No siempre tenemos todas las respuestas, pero hacernos estas preguntas es una buena forma de empezar.</p>
+<h3>¿Qué podemos descubrir?</h3>
+<p>Cuando aprendemos a conocernos mejor, podemos entender nuestras emociones, reconocer nuestros errores, valorar lo que tenemos y tomar decisiones con más claridad.</p>
+<p>No se trata de ser perfectos, sino de comprendernos y aprender de nuestras experiencias.</p>
+<h3>Libros recomendados</h3>
+<div class="world-books">
+<div class="world-book"><div class="book-cover cover-frankl"><span>EL HOMBRE<br>EN BUSCA<br>DE SENTIDO</span><small>VIKTOR FRANKL</small></div><div><strong>El hombre en busca de sentido — Viktor Frankl</strong><p>Invita a pensar qué le da sentido a nuestra vida y cómo encontrar motivos para seguir adelante incluso en momentos difíciles.</p><em>Ideal para reflexionar sobre el sentido de la vida.</em></div></div>
+<div class="world-book"><div class="book-cover cover-now"><span>EL PODER<br>DEL AHORA</span><small>ECKHART TOLLE</small></div><div><strong>El poder del ahora — Eckhart Tolle</strong><p>Habla sobre vivir el presente, prestar atención a nuestros pensamientos y no quedarnos atrapados todo el tiempo en el pasado o el futuro.</p><em>Ideal para aprender a prestar atención al presente.</em></div></div>
+<div class="world-book"><div class="book-cover cover-agreements"><span>LOS CUATRO<br>ACUERDOS</span><small>DON MIGUEL RUIZ</small></div><div><strong>Los cuatro acuerdos — Don Miguel Ruiz</strong><p>Propone cuatro ideas sencillas para mejorar nuestra manera de pensar, hablar y relacionarnos con los demás.</p><em>Ideal para reflexionar sobre nuestra manera de vivir.</em></div></div>
+</div>
+<h3>Para reflexionar</h3>
+<p>A veces pasamos mucho tiempo intentando entender a los demás, pero poco tiempo intentando entendernos a nosotros mismos.</p>
+<p><strong>Conocernos es un camino que comienza cuando nos animamos a mirar hacia adentro.</strong></p>
+<div class="topic-video world-video-note"><h3>Video breve</h3><p>Este espacio queda reservado para incorporar un video claro y directo, de no más de cinco minutos, sobre el autoconocimiento. Todavía no agregamos uno porque queremos confirmar que sea breve y adecuado para el tema.</p></div>
+</article>
 <article class="article"><h3>La conciencia</h3><p>La conciencia tiene que ver con cómo pensamos, sentimos y percibimos lo que nos rodea. Nos permite observar nuestras experiencias y reconocer cómo interpretamos lo que vivimos.</p></article>
 <article class="article"><h3>La energía</h3><p>La energía también es una manera cotidiana de hablar de lo que sentimos y transmitimos. Nuestro estado de ánimo, nuestras palabras y nuestras acciones pueden influir en el ambiente y en las personas con quienes compartimos.</p></article>
 <article class="article"><h3>La intuición</h3><p>A veces tenemos una impresión o una sensación antes de poder explicar por qué. Escuchar esa voz interior puede ayudarnos, sin dejar de pensar, observar y considerar lo que está pasando.</p></article>
