@@ -107,6 +107,7 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 .cover-agreements{background:linear-gradient(145deg,#a45f50,#d6a36b)}
 .world-video-note{margin-top:30px;padding:20px;background:#f1f5f8;border-radius:12px}
 .world-video-note p{font-size:18px}
+.world-inner-animation{display:block;width:100%;max-width:760px;height:auto;margin:18px auto;border-radius:14px}
 @media(max-width:680px){.world-visuals{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.world-visuals svg{width:120px}.world-book{grid-template-columns:82px 1fr;gap:13px}.book-cover{width:82px;height:122px;padding:9px 6px}.book-cover span{font-size:11px}.world-book p{font-size:16px}.world-book strong{font-size:17px}.world-book em{font-size:14px}}
 </style>
 </head>
@@ -140,7 +141,7 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <section id="espiritualidad"><div class="kicker">01 · Mirada interior</div><h2>Espiritualidad</h2><p class="intro">La espiritualidad puede ser una búsqueda personal para conocernos, comprender lo que sentimos y encontrar nuestra propia manera de relacionarnos con la vida. No necesita pertenecer a una religión ni aceptar creencias impuestas.</p>
 <div class="spirit-image-wrap"><img alt="Imagen simbólica elegida para la sección Espiritualidad" class="spirit-image" loading="lazy" src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2PAHNgg8my-C9kKI6nXqNw4CAVGZQg-ZbxHxfk-ZdofsL18v5snrnXm6Oa_c"/></div>
 <div class="columns">
-<article class="article world-inner-article">
+<article class="article world-inner-article" data-topic-title="El mundo interior">
 <h3>¿Qué es nuestro mundo interior?</h3>
 <p>Todos tenemos un mundo interior. Allí están nuestros pensamientos, sentimientos, recuerdos, sueños y emociones.</p>
 <p>Aunque no podemos verlo, forma parte de nuestra vida todos los días. Influye en cómo pensamos, cómo nos sentimos y cómo tratamos a los demás.</p>
@@ -167,7 +168,7 @@ footer strong{font-size:17px}footer p,footer a{font-size:15px}
 <h3>Para reflexionar</h3>
 <p>A veces pasamos mucho tiempo intentando entender a los demás, pero poco tiempo intentando entendernos a nosotros mismos.</p>
 <p><strong>Conocernos es un camino que comienza cuando nos animamos a mirar hacia adentro.</strong></p>
-<div class="topic-video world-video-note"><h3>Video breve</h3><p>Este espacio queda reservado para incorporar un video claro y directo, de no más de cinco minutos, sobre el autoconocimiento. Todavía no agregamos uno porque queremos confirmar que sea breve y adecuado para el tema.</p></div>
+<div class="topic-video world-video-note"><h3>Una mirada a nuestro mundo interior</h3><p>Una breve animación para comprender qué forma nuestro mundo interior y cómo podemos reconocerlo.</p><img class="world-inner-animation" src="mundo-interior.gif" alt="Animación explicativa sobre qué es nuestro mundo interior, qué lo compone y cómo podemos reconocerlo." loading="lazy"></div>
 </article>
 <article class="article"><h3>La conciencia</h3><p>La conciencia tiene que ver con cómo pensamos, sentimos y percibimos lo que nos rodea. Nos permite observar nuestras experiencias y reconocer cómo interpretamos lo que vivimos.</p></article>
 <article class="article"><h3>La energía</h3><p>La energía también es una manera cotidiana de hablar de lo que sentimos y transmitimos. Nuestro estado de ánimo, nuestras palabras y nuestras acciones pueden influir en el ambiente y en las personas con quienes compartimos.</p></article>
@@ -299,7 +300,7 @@ sections.forEach(id=>{const sec=document.getElementById(id);if(!sec)return;const
   const labels=['Símbolos de diferentes culturas','Símbolos y sus interpretaciones'];
   grids.forEach((g,gi)=>{const wrapper=make('div','topic-content');g.querySelectorAll(':scope > .symbol-card').forEach(c=>wrapper.append(c.cloneNode(true)));topics.push({title:labels[gi]||'Galería de símbolos',id:slug(labels[gi]||'galeria'),summary:'Conocé algunos símbolos y sus interpretaciones.',content:wrapper});});
  }
- articles.forEach(a=>{const h=a.querySelector('h3');if(!h)return;const title=h.textContent.trim();const content=a.cloneNode(true);const p=content.querySelector('p');const summary=p?p.textContent.trim().slice(0,155):'Entrá para conocer más sobre este tema.';topics.push({title,id:slug(title),summary,content});});
+ articles.forEach(a=>{const h=a.querySelector('h3');if(!h)return;const title=(a.dataset.topicTitle||h.textContent).trim();const content=a.cloneNode(true);const p=content.querySelector('p');const summary=p?p.textContent.trim().slice(0,155):'Entrá para conocer más sobre este tema.';topics.push({title,id:slug(title),summary,content});});
  // For sections whose topics are all in .columns, include them as separate pages.
  const intro=(sec.querySelector(':scope > .intro')||{}).textContent||'';
  const videos=id==='naturaleza'?[...sec.querySelectorAll('.video-card')]:[];
