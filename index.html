@@ -813,7 +813,16 @@ const blurbs={espiritualidad:'Conocernos, explorar nuestro mundo interior y nues
 const slug=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const sectionData={};
 function make(tag,cls,html){const e=document.createElement(tag);if(cls)e.className=cls;if(html!==undefined)e.innerHTML=html;return e;}
-function route(){const bits=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);if(!bits.length||bits[0]==='inicio'||bits[0]==='explorar')return {type:'home'};if(bits[0]==='consultas'||bits[0]==='agradecimientos')return {type:'extra',id:bits[0]};if(bits.length===1&&names[bits[0]])return {type:'section',id:bits[0]};if(bits.length>=2&&names[bits[0]])return {type:'topic',section:bits[0],topic:bits.slice(1).join('/')};return {type:'home'};}
+function route(){
+ let bits=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean);
+ bits=bits.map(part=>{try{return decodeURIComponent(part);}catch(_e){return part;}});
+ if(!bits.length||bits[0].toLowerCase()==='inicio'||bits[0].toLowerCase()==='explorar')return {type:'home'};
+ const section=(bits[0]||'').toLowerCase();
+ if(section==='consultas'||section==='agradecimientos')return {type:'extra',id:section};
+ if(bits.length===1&&names[section])return {type:'section',id:section};
+ if(bits.length>=2&&names[section])return {type:'topic',section,topic:slug(bits.slice(1).join('/'))};
+ return {type:'home'};
+}
 function pageUrl(section,topic){if(!section)return '#/inicio';if(section==='consultas'||section==='agradecimientos')return '#/'+section;return '#/'+section+(topic?'/'+topic:'');}
 function show(){const r=route();app.innerHTML='';
  if(r.type==='home'){
@@ -832,8 +841,8 @@ function show(){const r=route();app.innerHTML='';
   const grid=make('div','topic-grid');data.topics.forEach((t,i)=>{const a=make('a','nav-card',`<span class="number">TEMA 0${i+1}</span><h3>${t.title}</h3><p>${t.summary}</p>`);a.href=pageUrl(r.id,t.id);grid.append(a)});app.append(grid);
   if(r.id==='naturaleza'&&data.videos.length){const v=make('div','topic-video',`<h3>Videos para descubrir la naturaleza</h3><p>También podés encontrar estos videos dentro de los temas relacionados.</p>`);data.videos.forEach(card=>v.append(card.cloneNode(true)));app.append(v);}
  }else if(r.type==='topic'){
-  const data=sectionData[r.section];const t=data&&data.topics.find(x=>x.id===r.topic);
-  if(!t){location.href=pageUrl(r.section);return;}
+  const data=sectionData[r.section];const wanted=slug(r.topic||'');const t=data&&data.topics.find(x=>slug(x.id)===wanted||slug(x.title)===wanted);
+  if(!t){app.append(make('a','back-link','← Volver a '+names[r.section]));app.lastChild.href=pageUrl(r.section);app.append(make('div','view-heading',`<div class=\"kicker\">${names[r.section]}</div><h2>No encontramos ese tema</h2><p class=\"intro\">Elegí uno de los temas disponibles en la sección.</p>`));const grid=make('div','topic-grid');(data?.topics||[]).forEach((x,i)=>{const a=make('a','nav-card',`<span class=\"number\">TEMA 0${i+1}</span><h3>${x.title}</h3><p>${x.summary}</p>`);a.href=pageUrl(r.section,x.id);grid.append(a)});app.append(grid);return;}
   const back=make('a','back-link','← Volver a '+names[r.section]);back.href=pageUrl(r.section);app.append(back);
   app.append(make('div','view-heading',`<div class="kicker">${names[r.section]}</div><h2>${t.title}</h2>`));
   const content=make('div','topic-content');content.append(t.content.cloneNode(true));app.append(content);
